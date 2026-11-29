@@ -1,22 +1,15 @@
 # Hi, I'm Uday Gautam
 
-B.Tech CSE student (2027 batch) focused on backend development, AI integration and data systems.
-
-## Featured project
-
-**[ATLAS](https://github.com/udaydoessmth/genai_proj)** is an AI travel-planning app that generates structured itineraries with the Gemini API.
-- **Stack:** FastAPI, PostgreSQL (Supabase, row-level security), React + TypeScript, Streamlit
-- **Highlights:** token-based auth, schema-validated LLM output, server-side secret handling, pytest tests
-- [Live demo](https://genaiproj-darrb8nlwl7ukx7zq8klom.streamlit.app/)
-
-## Currently working on
-
+B.Tech CSE student (2027 batch) who likes building and shipping software: backend services, AI-powered apps and anything that connects systems together.
 
 ## Skills
-**Languages:** Python, JavaScript, TypeScript, SQL, C
+**Languages:** Python, C, JavaScript, TypeScript, SQL
 **Backend & data:** FastAPI, PostgreSQL, MongoDB
 **Tools:** Git, Linux
-<!-- Add Docker, Terraform, etc. only once you've used them in a project -->
+<!-- Add Docker, CI, cloud, etc. only after you've used them in a project -->
+
+## Currently building
+- [One real item]
 
 ## Contact
 [LinkedIn](https://linkedin.com/in/uday-gautam-5200a32ba) · udaysroad@gmail.com
